@@ -1,0 +1,34 @@
+====================================================================
+   AEGIS ENTERPRISE FIREWALL v10 - COMPLETE PROJECT DOCUMENTATION
+====================================================================
+
+[1] मुख्य और कोर सिस्टम फ़ाइलें (Core Engine Files)
+- main.py             : प्रोजेक्ट स्टार्ट करने वाली मुख्य फ़ाइल (इसमें एडमिन ईमेल व पासवर्ड सेव रहते हैं)।
+- config.py           : सभी सिस्टम सेटिंग्स, पोर्ट नंबर (8080, 5353), और ऐप्स की डोमेन लिस्ट।
+- database.py         : SQLite डेटाबेस (enterprise_firewall_v10.db) और ब्लॉक लिस्ट को मैनेज करने वाला इंजन।
+- engines.py          : DNS फ़ायरवॉल, लाइव इंटरनेट स्पीड मीटर, ईमेल अलर्ट और SSH/Telnet हनीपॉट इंजन।
+- dashboard.py        : मुख्य वेब सर्वर और ट्रैफ़िक राउटर जो सभी पेजों व API को जोड़ता है।
+
+[2] डैशबोर्ड के मॉड्यूलर और सिक्योरिटी ब्लॉक्स (Modular UI & Security)
+- pwa_assets.py       : Aegis Cyber Shield लोगो (PNG), मेनिफ़ेस्ट, घूमने वाली Splash Screen, Pull-to-Refresh,
+                        और 14 भारतीय भाषाओं (हिंदी, भोजपुरी, मैथिली, उर्दू, बंगाली, मराठी आदि) का ट्रांसलेटर।
+- auth_security.py    : लॉगिन पासवर्ड जाँच (PBKDF2), सेशन कुकीज़, CSRF सुरक्षा और ब्रूट-फ़ोर्स लॉक।
+- firewall_actions.py : डैशबोर्ड के सभी ब्लॉक/अनब्लॉक बटनों, पैनिक लॉक और लॉग्स साफ़ करने का लॉजिक।
+- admin_console.py    : अलग से खुलने वाला Safe Admin Console — जहाँ से सीधे ईमेल/पासवर्ड बदलकर ऑटो-सेव
+                        किया जा सकता है और सुरक्षित Whitelist CLI कमांड चलाए जा सकते हैं।
+- smart_tools.py      : अलग से खुलने वाले Smart Security Tools — इसमें Scheduled Bedtime/Study Auto-Lock,
+                        Daily Data Limit Alert, Phishing Link Scanner, VIP Mode और Rules Backup शामिल हैं।
+- login_view.py       : लॉगिन पेज का HTML डिज़ाइन।
+- ui_views.py         : मुख्य डैशबोर्ड का नेटिव ऐप डिज़ाइन, SVG आइकन, Connected Devices और App Focus Timers।
+- ui_styles.py        : पूरे ऐप की डार्क साइबर-एमराल्ड थीम और CSS स्टाइलिंग।
+
+[3] डेटाबेस और सिस्टम कैश (Database & Cache)
+- enterprise_firewall_v10.db : वर्तमान सक्रिय डेटाबेस (लॉग्स, हमले और ब्लॉक लिस्ट इसी में स्टोर होती है)।
+- __pycache__         : Python की कंपाइल्ड (.pyc) फ़ाइलों का फ़ोल्डर।
+
+[4] पुरानी / अनावश्यक फ़ाइलें (Unused Backup Files)
+- enterprise_firewall_v9.db  : पुराने वर्ज़न का डेटाबेस बैकअप।
+- logo_pwa.py         : शुरुआती टेस्टिंग की पुरानी लोगो फ़ाइल।
+- ligo.py             : अनावश्यक फ़ाइल।
+- login_viwes.py      : गलत स्पेलिंग वाली पुरानी फ़ाइल।
+====================================================================
