@@ -1,6 +1,6 @@
 import os
-os.environ.setdefault("FW_ADMIN_EMAIL", "vaibhav763130@gmail.com")
-os.environ.setdefault("FW_ADMIN_PASS", "7631304621@badal")
+os.environ.setdefault("FW_ADMIN_EMAIL", "vaibhav852161@gmail.com")
+os.environ.setdefault("FW_ADMIN_PASS", "852161@badal")
 
 import time
 import threading
